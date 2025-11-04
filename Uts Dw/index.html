@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Photomatics Karyawan — Generator Kartu Profil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Photomatics — Generator Kartu Profil</h1>
+    <button id="theme-toggle">🌙 Mode Gelap</button>
+    <p class="lead">
+      Buat kartu profil karyawan secara langsung! Isi formulir di bawah dan lihat hasilnya di pratinjau.
+    </p>
+  </header>
+
+  <main class="container">
+    <!-- Panel Form Input -->
+    <section id="panel-form">
+      <form id="form-profil" aria-label="Panel Kontrol Generator Kartu Profil">
+        <fieldset>
+          <legend>Data Karyawan</legend>
+<br></br>
+          <label for="nama">Nama Lengkap</label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="contoh: Bagus Mukti Legowo"
+            autocomplete="name"
+          />
+
+          <label for="jabatan">Jabatan</label>
+          <input
+            type="text"
+            id="jabatan"
+            name="jabatan"
+            placeholder="contoh: Crew"
+          />
+
+          <label for="bio">Kehadiran / Bio</label>
+          <textarea
+            id="bio"
+            name="bio"
+            rows="4"
+            placeholder="Kehadiran atau bio karyawan..."
+          ></textarea>
+
+
+          <!-- Kamera dan Kanvas -->
+          <video
+            id="kamera"
+            autoplay
+            playsinline
+            style="display:none; width:100%; border-radius:0.75rem; margin-top:1rem;"
+          ></video>
+          <canvas id="kanvas" style="display:none;"></canvas>
+        </fieldset>
+      </form>
+    </section>
+
+    <!-- Area Pratinjau -->
+    <section id="preview-card" aria-live="polite">
+      <article class="card">
+        <img
+          id="preview-foto"
+          src=""
+          alt="Foto profil"
+          style="display:none"
+        />
+        <h2 id="preview-nama">Nama Anda</h2>
+        <p id="preview-jabatan">Jabatan</p>
+        <p id="preview-bio">
+          Bio Anda akan muncul di sini. Isi formulir di sebelah kiri untuk memperbarui pratinjau.
+        </p>
+
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Photomatics • Dibuat oleh: Bagus Mukti Legowo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
